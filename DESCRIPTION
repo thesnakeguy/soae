@@ -39,7 +39,15 @@ Imports:
     SOmap,
     raster,
     cowplot,
-    bowerbird
+    bowerbird,
+    tidyr,           
+    mgcv,            
+    MASS,            
+    lme4,            
+    emmeans,         
+    broom.mixed,     
+    stats,           
+    utils            
 Suggests:
     rnaturalearthdata
 Remotes:
