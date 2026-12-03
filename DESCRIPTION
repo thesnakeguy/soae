@@ -47,7 +47,8 @@ Imports:
     emmeans,         
     broom.mixed,     
     stats,           
-    utils            
+    utils,
+    ncdf4            
 Suggests:
     rnaturalearthdata
 Remotes:
